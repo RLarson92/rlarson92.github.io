@@ -1,0 +1,22 @@
+#
+# This file contains configuration flags to customize your site
+#
+
+# Name of your site (displayed in the header)
+name: Rachel Larson
+
+# Short bio or description (displayed in the header)
+description: Urban Ecologist
+
+# URL of your avatar or profile pic
+
+future: true
+footer-links:
+email: rlarson@sdnhm.org
+github: rlarson92
+instagram: sciurusstitches
+
+exclude:
+-LICENSE
+-README.md
+-R
