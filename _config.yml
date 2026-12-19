@@ -12,11 +12,26 @@ description: Urban Ecologist
 
 future: true
 footer-links:
-email: rlarson@sdnhm.org
-github: rlarson92
-instagram: sciurusstitches
+  email: rlarson@sdnhm.org
+  github: rlarson92
+  instagram: sciurusstitches
+
+permalink: /:title/
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rogue
+  syntax_highlighter_opts:
+    css_class: "highlight"
+
+sass:
+  style: :expanded
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
 
 exclude:
--LICENSE
--README.md
--R
+  - LICENSE
+  - README.md
+  - R
