@@ -15,6 +15,11 @@ footer-links:
   email: rlarson@sdnhm.org
   github: rlarson92
   instagram: sciurusstitches
+  linkedin: rlarson92
+
+url: rlarson92.github.io
+
+baseurl: ""
 
 permalink: /:title/
 
