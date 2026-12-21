@@ -4,7 +4,6 @@ title:
 permalink: /publications/
 ---
 
-## Peer-reviewed publications
 <sup>\*</sup> denotes undergraduate coauthor
 #### 2026
 [11] **Larson, R.N.**, Campion, C, Cardenas, J., McCarthy, A., & Thompson, M.E. (2026). Tripartite model of community science produces positive outcomes for all parties in air quality monitoring project. *Citizen Science: Theory and Practice* [Link](https://doi.org/10.5334/cstp.985)
