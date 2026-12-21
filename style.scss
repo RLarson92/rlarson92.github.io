@@ -76,12 +76,13 @@ p {
 }
 
 a {
-  color: $blue;
+  color: $chocolate;
   text-decoration: none;
   cursor: pointer;
   &:hover,
   &:active {
-    color: $blue;
+    color: $darkOrange;
+    text-decoration: underline;
   }
 }
 
@@ -137,12 +138,12 @@ img {
 
 // Specify the color of the selection
 ::-moz-selection {
-  color: $black;
-  background: $lightGray;
+  color: $darkGrey;
+  background: $linen;
 }
 ::selection {
-  color: $black;
-  background: $lightGray;
+  color: $darkGrey;
+  background: $linen;
 }
 
 // Nicolas Gallagher's micro clearfix hack
@@ -278,7 +279,7 @@ nav {
 
     @include mobile {
       margin: 0 10px;
-      color: $blue;
+      color: $chocolate;
     }
   }
 }
